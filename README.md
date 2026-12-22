@@ -1,10 +1,11 @@
-### Hi I am Raymond👋
+### Hi, I'm Raymond 👋
 
-🧑🏾‍💻 Tech stack: Python/Go/TypeScript
+Software engineer in Nairobi, Kenya. I build software end to end in **Go**, **Python** and **TypeScript**, and I'm especially interested in scalable and distributed systems.
 
-🧑🏾‍💻 Open-minded and ready to learn
+#### 🧰 Stack
 
-🔗 Lets link up [Twitter](https://twitter.com/_raykipkorir)
+Go · Python · TypeScript · Django · FastAPI · React · PostgreSQL · MySQL · MongoDB · gRPC
 
-#### Find me on these platforms
-[<img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/raykipkorir/) [<img src="https://img.shields.io/badge/medium-%2312100E.svg?&style=for-the-badge&logo=medium&logoColor=white" />](https://medium.com/@raykipkorir) [<img src="https://img.shields.io/badge/twitter-%231DA1F2.svg?&style=for-the-badge&logo=twitter&logoColor=white" />](https://twitter.com/_raykipkorir) [<img src = "https://img.shields.io/badge/youtube-%23E4405F.svg?&style=for-the-badge&logo=youtube&logoColor=white">](https://www.youtube.com/@codewithray)
+#### 📫 Reach me
+
+[Website](https://raykipkorir.com) · [LinkedIn](https://www.linkedin.com/in/raykipkorir/) · [X](https://x.com/_raykipkorir) · [Medium](https://medium.com/@raykipkorir) · hello@raykipkorir.com
